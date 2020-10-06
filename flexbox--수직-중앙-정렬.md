@@ -27,3 +27,5 @@ Flexbox와 함께라면 더 이상 걱정할 필요가 없습니다. 이제 어�
 ```
 FLEX 레이아웃 참고
 https://joshuajangblog.wordpress.com/2016/09/19/learn-css-flexbox-in-3mins/
+
+[ justify-content align-items](https://ipex.tistory.com/entry/CSS3-flex-Box-justifycontent-alignitems)
